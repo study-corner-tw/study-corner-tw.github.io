@@ -37,16 +37,16 @@ page = f"""<!DOCTYPE html>
 *{{box-sizing:border-box}}body{{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#faf6ef;color:#333}}
 header{{text-align:center;padding:28px 16px 8px}}h1{{font-size:24px;margin:0 0 6px;color:#5b4636}}
 header p{{margin:0;color:#8a7a68;font-size:14px}}
-.grid{{max-width:640px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}}
+.grid{{max-width:960px;margin:0 auto;padding:14px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}}
 .card{{background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 10px rgba(91,70,54,.10);display:flex;flex-direction:column}}
 .card img{{width:100%;aspect-ratio:1;object-fit:cover;display:block}}
 .ph{{aspect-ratio:1;background:#f0e4d3;color:#b09a7d;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700}}
 .body{{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}}
 .no{{font-size:12px;color:#c08a4e;font-weight:700;letter-spacing:.05em}}
-h2{{font-size:16px;margin:0;line-height:1.35}}
+h2{{font-size:15px;margin:0;line-height:1.35}}
 .price{{margin:0;font-size:17px;font-weight:800;color:#d3543a}}
 .cta{{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:#fff;background:#ee4d2d;border-radius:10px;text-align:center;padding-bottom:8px}}
-footer{{text-align:center;color:#a5937f;font-size:12px;padding:8px 16px 32px}}
+@media(min-width:700px){{.grid{{grid-template-columns:repeat(3,1fr);gap:16px;padding:20px}}h1{{font-size:30px}}}}@media(max-width:360px){{.grid{{gap:8px;padding:10px}}h2{{font-size:14px}}.body{{padding:10px}}}}footer{{text-align:center;color:#a5937f;font-size:12px;padding:8px 16px 32px}}
 </style></head><body>
 <header><h1>{html.escape(data['title'])}</h1><p>{html.escape(data['subtitle'])}</p></header>
 <main class="grid">
